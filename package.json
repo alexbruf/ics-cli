@@ -1,0 +1,17 @@
+{
+  "name": "ics-cli",
+  "version": "0.1.0",
+  "description": "CLI tool to read ICS calendar files from URLs or local files — AI-friendly JSON output",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "build": "bun build --compile src/index.ts --outfile ics-cli"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "ical.js": "^2.1.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.9"
+  }
+}
